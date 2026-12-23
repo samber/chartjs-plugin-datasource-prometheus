@@ -41,7 +41,7 @@
         "@rollup/plugin-replace": "^6.0.1",
         "@rollup/plugin-terser": "^1.0.0",
         "chart.js": "~4.2.1",
-        "npm-check-updates": "^19.3.1",
+        "npm-check-updates": "^23.1.0",
         "rollup": "^3.29.5",
         "rollup-plugin-typescript2": "^0.36.0"
     },
